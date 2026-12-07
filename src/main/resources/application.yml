@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: DependencyInjection
+  profiles:
+    active : sms
